@@ -187,9 +187,9 @@ async def button_callback(update: Update, context: ContextTypes.DEFAULT_TYPE):
         await query.message.reply_text("Image load karne mein error aayi, link ya photo check karein.")
 
 def main():
-    TOKEN = os.environ.get("9210813589:AAHPGTbzMsViyo9WZ9nq5Flc0sRmxnM0h70")
+    TOKEN = os.environ.get("TOKEN")
     
-    app = ApplicationBuilder().token(9210813589:AAHPGTbzMsViyo9WZ9nq5Flc0sRmxnM0h70).build()
+    app = ApplicationBuilder().token(TOKEN).build()
     
     # Handlers add karna
     app.add_handler(MessageHandler((filters.TEXT | filters.PHOTO) & (~filters.COMMAND), handle_message))
